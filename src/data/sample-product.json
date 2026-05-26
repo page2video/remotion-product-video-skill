@@ -1,0 +1,17 @@
+{
+  "brand": "Northline",
+  "productName": "TrailFlex Everyday Backpack",
+  "tagline": "Built for commutes, flights, and weekend trails.",
+  "features": [
+    "Weather-resistant recycled shell",
+    "Dedicated 16-inch laptop compartment",
+    "Quick-access travel pockets"
+  ],
+  "cta": "Shop the launch offer",
+  "brandColor": "#2563eb",
+  "logoUrl": "",
+  "imageUrls": [
+    "/demo-product.svg"
+  ],
+  "format": "portrait"
+}

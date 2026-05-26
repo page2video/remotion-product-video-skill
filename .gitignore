@@ -1,0 +1,10 @@
+node_modules
+out
+dist
+.DS_Store
+.env
+.env.local
+
+# Local product photos are often private customer assets.
+public/product-images/*
+!public/product-images/.gitkeep

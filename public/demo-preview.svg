@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+  <title id="title">Remotion product video demo preview</title>
+  <desc id="desc">A preview frame showing a product image, short ecommerce copy, and Page2Video hosted call to action.</desc>
+  <rect width="1200" height="675" fill="#0f172a"/>
+  <circle cx="188" cy="124" r="185" fill="#2563eb" opacity=".22"/>
+  <circle cx="1070" cy="610" r="220" fill="#ffffff" opacity=".07"/>
+  <rect x="82" y="70" width="1036" height="535" rx="34" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <rect x="132" y="120" width="404" height="435" rx="28" fill="#f8fafc"/>
+  <ellipse cx="334" cy="501" rx="132" ry="18" fill="#cbd5e1"/>
+  <path d="M252 261c0-70 45-122 118-122s118 52 118 122v189c0 41-27 67-68 67H320c-41 0-68-26-68-67V261Z" fill="#2563eb"/>
+  <path d="M303 218c10-33 30-50 67-50s57 17 67 50" fill="none" stroke="#0f172a" stroke-width="22" stroke-linecap="round"/>
+  <path d="M252 294c-49 18-78 62-78 119v68" fill="none" stroke="#1e293b" stroke-width="30" stroke-linecap="round"/>
+  <path d="M488 294c49 18 78 62 78 119v68" fill="none" stroke="#1e293b" stroke-width="30" stroke-linecap="round"/>
+  <rect x="314" y="331" width="112" height="103" rx="20" fill="#eff6ff"/>
+  <path d="M314 362h112" stroke="#93c5fd" stroke-width="10"/>
+  <circle cx="442" cy="470" r="13" fill="#f97316"/>
+  <text x="610" y="174" fill="#60a5fa" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800" letter-spacing="0">PRODUCT INTRO VIDEO</text>
+  <text x="610" y="254" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="66" font-weight="900" letter-spacing="0">Turn product data</text>
+  <text x="610" y="324" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="66" font-weight="900" letter-spacing="0">into short videos</text>
+  <text x="610" y="391" fill="#cbd5e1" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="0">Open-source Remotion template for AI coding agents.</text>
+  <rect x="610" y="446" width="370" height="60" rx="12" fill="#2563eb"/>
+  <text x="640" y="485" fill="#ffffff" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" letter-spacing="0">Hosted version: Page2Video</text>
+  <text x="610" y="548" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="0">No-code product videos: page2video.com/product-intro-video</text>
+</svg>

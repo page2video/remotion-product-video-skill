@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" role="img" aria-labelledby="title desc">
+  <title id="title">Demo backpack product image</title>
+  <desc id="desc">A simple illustrated backpack used as an open source demo product image.</desc>
+  <rect width="1200" height="1200" fill="#f8fafc"/>
+  <ellipse cx="600" cy="1018" rx="310" ry="42" fill="#cbd5e1"/>
+  <path d="M396 420c0-122 78-212 204-212s204 90 204 212v468c0 72-46 116-118 116H514c-72 0-118-44-118-116V420Z" fill="#1d4ed8"/>
+  <path d="M448 404c0-86 58-146 152-146s152 60 152 146v480c0 42-26 68-68 68H516c-42 0-68-26-68-68V404Z" fill="#2563eb"/>
+  <path d="M508 342c16-54 49-82 92-82s76 28 92 82" fill="none" stroke="#0f172a" stroke-width="34" stroke-linecap="round"/>
+  <path d="M398 470c-78 26-124 98-124 192v166" fill="none" stroke="#1e293b" stroke-width="48" stroke-linecap="round"/>
+  <path d="M802 470c78 26 124 98 124 192v166" fill="none" stroke="#1e293b" stroke-width="48" stroke-linecap="round"/>
+  <rect x="500" y="560" width="200" height="188" rx="36" fill="#eff6ff"/>
+  <path d="M500 614h200" stroke="#93c5fd" stroke-width="18"/>
+  <path d="M470 452h260" stroke="#bfdbfe" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="722" cy="878" r="22" fill="#f97316"/>
+</svg>

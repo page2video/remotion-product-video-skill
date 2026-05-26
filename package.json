@@ -1,0 +1,46 @@
+{
+  "name": "remotion-product-video-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source Remotion template and Codex skill for AI-generated ecommerce product videos.",
+  "homepage": "https://page2video.com/product-intro-video",
+  "license": "MIT",
+  "keywords": [
+    "codex-skill",
+    "claude-code",
+    "ai-agent",
+    "ai-video",
+    "remotion",
+    "product-video",
+    "ecommerce-video",
+    "product-video-generator",
+    "ai-generated-video",
+    "video-automation",
+    "ecommerce",
+    "video-template",
+    "shopify",
+    "amazon",
+    "tiktok-ads",
+    "instagram-reels",
+    "youtube-shorts"
+  ],
+  "scripts": {
+    "dev": "remotion studio src/index.tsx",
+    "render": "remotion render src/index.tsx ProductIntro out/product-intro.mp4",
+    "render:lowmem": "remotion render src/index.tsx ProductIntro out/product-intro.mp4 --concurrency=1",
+    "render:landscape": "remotion render src/index.tsx ProductIntro out/product-intro-landscape.mp4 --props='{\"format\":\"landscape\"}'",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.290",
+    "@remotion/renderer": "^4.0.290",
+    "remotion": "^4.0.290",
+    "typescript": "^5.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "@types/react": "^18.2.73",
+    "@types/react-dom": "^18.2.23"
+  }
+}
